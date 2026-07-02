@@ -1,0 +1,9 @@
+{% if subtitle %}
+	<h3 class="subtitle">
+		<span class="subtitle subtitle__color">#</span>
+		{{ subtitle }}</h3>
+{% endif %}
+
+{% if link is defined and link is not empty and link.url is not empty %}
+	<a class="subtitle--link" href="{{ link.url }}">{{ link.label }}</a>
+{% endif %}

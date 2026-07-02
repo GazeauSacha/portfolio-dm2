@@ -1,0 +1,131 @@
+color: orange
+fieldLayouts:
+  2bad5ba0-96bc-4ba1-9407-0b0eb649be73:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-03-11T17:16:50+00:00'
+            elementCondition: null
+            fieldUid: 28852902-49d7-483f-b51c-fb135ed68234 # Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4bf362a9-1231-483d-a21a-6b3af90a7e79
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T09:25:16+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cff3e77e-8f09-4f60-9369-f911c8c27594
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-03-11T17:06:17+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 29cca981-3aa3-43b6-afad-e56e652d8d84
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-04-05T23:00:11+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f5b9a473-3ae7-4cf5-91e9-2630a619e95e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T09:25:16+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fa366d47-acd5-4c49-a0e9-1a29634f380b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T09:25:16+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: href2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a3f88bf2-8733-40f7-999b-6b569c6a3917
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2f6b59b1-f93d-40f7-a360-bd7b46324274
+        userCondition: null
+handle: appsBlock
+hasTitleField: true
+icon: image-landscape
+name: 'Apps Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: language
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

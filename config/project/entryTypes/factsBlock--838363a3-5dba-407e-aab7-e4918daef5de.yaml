@@ -1,0 +1,37 @@
+color: orange
+fieldLayouts:
+  9783fea9-7dcf-4d97-b265-86508201db18:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-03-20T11:00:12+00:00'
+            elementCondition: null
+            fieldUid: bb08e443-af33-4a67-b6e7-b125871fed5e # Rich Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bc6e808b-1257-4062-806d-0ca9e7275e9b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 8e3f3d19-0c58-4361-9cfb-06a583048972
+        userCondition: null
+handle: factsBlock
+hasTitleField: false
+icon: square
+name: 'Facts Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: language
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: language

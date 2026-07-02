@@ -1,0 +1,9 @@
+baseUrl: $TERTIARY_SITE_URL
+enabled: '1'
+handle: PortfolioFr
+hasUrls: true
+language: fr-BE
+name: 'Portfolio fr'
+primary: false
+siteGroup: 209f9486-9354-4f97-aaae-3db637921991 # portfolio
+sortOrder: 3

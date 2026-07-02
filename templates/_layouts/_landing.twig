@@ -1,0 +1,67 @@
+{% extends "_layouts/_nav-footer.twig" %}
+
+{% block main %}
+
+
+	<div class="hero fade-in">
+		<section class="hero--left">
+			<h2 class="hero--title">{{ entry.richText }}</h2>
+			<p class="sentence">{{entry.simpleText }}</p>
+			<a class="button" href="{{ entry.href }}" class="btn">{{ entry.href.label}}</a>
+		</section>
+		<img class="hero--right" src="{{ entry.image.one.url }}" alt="{{ entry.image.one.title ?? 'Project image' }}" class="card__image">
+	</div>
+	<div class="quote fade-in">
+		<blockquote>
+			<p>{{entry.limitedText}}</p>
+			<cite>
+				{{ entry.limitedText2 }}</cite>
+		</blockquote>
+	</div>
+
+
+	<section class="projects fade-in">
+		{% include "_components/_subtitle.twig" with {
+		subtitle: entry.limitedText3,
+		link: entry.href2,
+	} %}
+		{% include "_components/_projectList.twig" with { section: 'appProject' } %}
+	</section>
+	{% include "_components/_skills.twig" with {
+        subtitle: entry.limitedText4
+    } %}
+
+
+	<section id="about" class="about fade-in">
+		<div class="about--content">
+			<h3 class="subtitle">
+				<span>#</span>
+				{{entry.limitedText5}}
+			</h3>
+			<p class="about--text">{{entry.simpleText4}}</p>
+			<a class="button" href="{{entry.href3}}">{{entry.href3.label}}</a>
+		</div>
+		<img class="about-img" src="{{ entry.image.one.url }}" alt="{{ entry.image.one.title ?? 'Sacha Gazeau' }}">
+	</section>
+
+	<section id="contact" class="contact fade-in">
+		<div class="contact--content">
+			<h3 class="subtitle">
+				<span>#</span>
+				{{ entry.limitedText6 }}</h3>
+			<p class="contact--text">
+				{{ entry.simpleText2 }}
+			</p>
+		</div>
+		<div>
+			<button popovertarget="info" class=" button">{{ entry.simpleText3 }}
+			</button>
+			<div popover id="info" class="contact--popover">
+				<address>
+					{{ entry.richText2 }}
+				</address>
+			</div>
+		</div>
+	</section>
+
+{% endblock %}

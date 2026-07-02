@@ -1,0 +1,41 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 81cc9565-2caf-408a-be31-551c5e3594ae # Apps Block
+handle: appProject
+maxAuthors: 1
+name: 'App Project'
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  7a28bd26-7179-4df2-aeee-5de1a2edfe6b: # Portfolio fr
+    enabledByDefault: true
+    hasUrls: true
+    template: _components/_project.twig
+    uriFormat: '{slug}'
+  137189eb-2a1c-408d-b50c-de1e9014893f: # Portfolio en
+    enabledByDefault: true
+    hasUrls: true
+    template: _components/_project.twig
+    uriFormat: '{slug}'
+  c7c94377-c0d0-4616-a042-91fcb8bb348e: # Portfolio
+    enabledByDefault: true
+    hasUrls: true
+    template: _components/_project.twig
+    uriFormat: '{slug}'
+structure:
+  maxLevels: 1
+  uid: 60ac98c7-c523-4830-8529-c3121d4e21cf
+type: structure

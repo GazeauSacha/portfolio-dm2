@@ -1,0 +1,38 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 4c136a13-f0f3-49eb-a38f-b56471eed097 # Project Page
+handle: projectPage
+maxAuthors: 1
+name: 'Project Page'
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  7a28bd26-7179-4df2-aeee-5de1a2edfe6b: # Portfolio fr
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/-project-page.twig
+    uriFormat: '{slug}'
+  137189eb-2a1c-408d-b50c-de1e9014893f: # Portfolio en
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/-project-page.twig
+    uriFormat: '{slug}'
+  c7c94377-c0d0-4616-a042-91fcb8bb348e: # Portfolio
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/-project-page.twig
+    uriFormat: '{slug}'
+type: single

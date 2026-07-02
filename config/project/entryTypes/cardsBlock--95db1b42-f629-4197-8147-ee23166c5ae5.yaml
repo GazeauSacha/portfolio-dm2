@@ -1,0 +1,99 @@
+color: orange
+fieldLayouts:
+  593bdeb0-b843-43c9-9a18-bf66ccbe2ff5:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-03-11T17:07:19+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 9bd11824-142e-442d-b9cf-194524f105c9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-12T16:25:47+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d3f25377-1a99-48da-92b1-15dedbaeb858
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-12T16:25:47+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 643a7fd3-a264-40b4-9795-81bf7a8ba621
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-11T17:17:09+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 940eaed4-9f3d-434f-899d-934c7f7cbe14
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d6563f9f-a93a-4534-adf0-bcbc184f5b31
+        userCondition: null
+handle: cardsBlock
+hasTitleField: true
+icon: diamond
+name: 'Cards Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: language
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: language

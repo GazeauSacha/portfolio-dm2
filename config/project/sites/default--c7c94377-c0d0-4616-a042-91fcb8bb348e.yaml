@@ -1,0 +1,9 @@
+baseUrl: $PRIMARY_SITE_URL
+enabled: true
+handle: default
+hasUrls: true
+language: nl-BE
+name: Portfolio
+primary: true
+siteGroup: 209f9486-9354-4f97-aaae-3db637921991 # portfolio
+sortOrder: 1

@@ -1,0 +1,67 @@
+color: lime
+fieldLayouts:
+  83ad3ff6-69a2-46c5-949b-a02eb6d5a035:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-03-11T17:16:35+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 6e9ee18e-bcff-4343-8816-6e155421055b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-11T17:18:09+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: Home
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 132b7941-c3a3-4f63-b008-58d9ad940074
+            userCondition: null
+            warning: null
+            width: 25
+        name: Content
+        uid: 67ea3d1d-b0a9-4924-a2d6-d5f24e5bf191
+        userCondition: null
+handle: links
+hasTitleField: true
+icon: anchor
+name: Links
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: language
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: language

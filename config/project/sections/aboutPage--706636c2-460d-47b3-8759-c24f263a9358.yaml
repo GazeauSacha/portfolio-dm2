@@ -1,0 +1,38 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: e3f55da5-2953-4d81-8bd8-93f1f3eab98b # About Page
+handle: aboutPage
+maxAuthors: 1
+name: 'About Page '
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  7a28bd26-7179-4df2-aeee-5de1a2edfe6b: # Portfolio fr
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_about-page.twig
+    uriFormat: sur-moi
+  137189eb-2a1c-408d-b50c-de1e9014893f: # Portfolio en
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_about-page.twig
+    uriFormat: about-me
+  c7c94377-c0d0-4616-a042-91fcb8bb348e: # Portfolio
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_about-page.twig
+    uriFormat: over-mij
+type: single

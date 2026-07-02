@@ -1,0 +1,27 @@
+{% set entries = craft.entries.section(section).orderBy('structureelements.level') %}
+
+<ul class="project--items">
+	{% for entr in entries %}
+		<li class="project--item">
+			{% set image = entr.image.one() %}
+			{% if image %}
+				<img class="project--img" src="{{ image.url }}" alt="{{ entr.title ?? 'Project image' }}" class="card__image">
+			{% endif %}
+			<p class="project--languag">{{ entr.limitedText }}</p>
+			<div class="project--content">
+				<p class="project--subtitle">{{ entr.title }}</p>
+				<p>{{ entr.simpleText }}</p>
+				<div class="project--links">
+					<a class="project--link" href="{{ entr.href.url }}" target="_blank">{{ entr.href.label }}</a>
+
+					{% set site = entr.href2 %}
+					{% if site %}
+						<a class="project--link project--code" href="{{ entr.href2.url }}" target="_blank">{{ entr.href2.label }}</a>
+					{% endif %}
+
+
+				</div>
+			</div>
+		</li>
+	{% endfor %}
+</ul>

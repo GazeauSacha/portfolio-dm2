@@ -1,0 +1,9 @@
+baseUrl: $SECUNDARY_SITE_URL
+enabled: '1'
+handle: portfolioEn
+hasUrls: true
+language: en
+name: 'Portfolio en'
+primary: false
+siteGroup: 209f9486-9354-4f97-aaae-3db637921991 # portfolio
+sortOrder: 2

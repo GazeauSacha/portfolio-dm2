@@ -1,0 +1,385 @@
+color: cyan
+fieldLayouts:
+  dcb75b56-22ec-43c2-a8e7-1f7a6613fd2c:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-03-26T17:14:43+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 86366b9a-6af0-4580-a824-06217d4b9feb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: bb08e443-af33-4a67-b6e7-b125871fed5e # Rich Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 73f1b290-f562-4bde-b420-c23537f5c1c7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d8cd9d0a-776c-4485-8a8d-4d664cce6377
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-11T17:20:36+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c4d03c65-17c4-42cd-a9ca-afb71f0fce39
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-25T16:26:44+00:00'
+            elementCondition: null
+            fieldUid: 28852902-49d7-483f-b51c-fb135ed68234 # Image
+            handle: image2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 802b8f41-ff2e-4b93-b0e0-63f14584756d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:00:20+00:00'
+            elementCondition: null
+            type: craft\fieldlayoutelements\LineBreak
+            uid: cc9ac136-60c0-4e65-b07c-08370bcecac5
+            userCondition: null
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: quote
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ab13952a-b0a7-41d0-bc0a-5fc4ded4c975
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: limitedText2
+            includeInCards: false
+            instructions: null
+            label: Autor
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 182aff37-5583-4f5b-8818-d997bb0b959b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: b372e202-ddc9-4396-9a8f-278c6cdfa7ce
+            userCondition: null
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: limitedText3
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 82d3fb30-5ba4-4d45-916f-e1cfe112737a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: href2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 80821ac9-8db5-4fa9-acdc-5db35d8428e6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:24:44+00:00'
+            elementCondition: null
+            fieldUid: e1d099a7-87c8-458e-b426-b778adb64f3d # Section Selector
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 744604b4-b23d-426c-a415-0189edc6b50a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:23:42+00:00'
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 144fcb80-5f52-48dd-88c9-f845252d34bc
+            userCondition: null
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: limitedText4
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17c63553-dd27-44c8-b702-4ae9f3c4ba7d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: e1d099a7-87c8-458e-b426-b778adb64f3d # Section Selector
+            handle: sectionSelector2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d1194aac-dbac-4b96-9d01-90163f398f86
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 114d3e64-0ac5-4485-a091-74f1d99418d8
+            userCondition: null
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: limitedText5
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 808661a5-b758-40ae-8ccf-501447b65b3d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-04-07T13:40:41+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: simpleText4
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 26a0cdc2-da84-4619-b757-5feb7ba080d6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: 5e380f58-1516-47c1-950e-3bf20d553b39 # Link
+            handle: href3
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae5db109-86ab-4945-86f5-ae6a4c05b219
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: 28852902-49d7-483f-b51c-fb135ed68234 # Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b4479901-5deb-43df-b1d3-d013851e2db0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 97f62b12-d375-4f81-80f9-0a7b318d2296
+            userCondition: null
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: c54d15cb-4a86-4d59-9189-a79bb025dfa3 # Limited Text
+            handle: limitedText6
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c723a57a-8e14-4761-ada3-f8abfada28a8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: simpleText2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c9fc1856-067c-418b-97c2-f59661328b2f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-03-20T10:29:00+00:00'
+            elementCondition: null
+            fieldUid: 8f51905c-0eff-416a-9d41-7f31f0dd5fe0 # Simple Text
+            handle: simpleText3
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5b2f1610-ba7b-442e-afc4-6aa408453025
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-04-07T15:18:23+00:00'
+            elementCondition: null
+            fieldUid: bb08e443-af33-4a67-b6e7-b125871fed5e # Rich Text
+            handle: richText2
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 30b00c97-2239-4916-889c-00a046778d7b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Top
+        uid: ddc9b778-1e10-4a99-818f-2cf68f75b137
+        userCondition: null
+handle: landingPage
+hasTitleField: true
+icon: bullhorn
+name: 'Landing Page'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: language
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: language

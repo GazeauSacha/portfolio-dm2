@@ -1,0 +1,25 @@
+{% extends "_layouts/_nav-footer.twig" %}
+
+{% block main %}
+	{% include "_components/_title.twig" with {
+		title: entry.limitedText,
+		description: entry.limitedText2
+	} %}
+	<section class="projects fade-in">
+
+		{% include "_components/_subtitle.twig" with {
+		subtitle: entry.limitedText3,
+	} %}
+		{% include "_components/_projectList.twig" with { section: 'appProject' } %}
+	</section>
+
+
+	<section class="projects project--small">
+		{% include "_components/_subtitle.twig" with {
+		subtitle: entry.limitedText4,
+	} %}
+		{% include "_components/_projectList.twig" with { section: 'smallProjects' } %}
+
+	</section>
+
+</div>{% endblock %}

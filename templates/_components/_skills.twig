@@ -1,0 +1,24 @@
+<section id="skills" class="skills fade-in">
+
+	{% include "_components/_subtitle.twig" with {
+    subtitle: subtitle
+} %}
+
+	{% set skillsEntries = craft.entries.section('skills').orderBy('structureelements.level') %}
+
+	<div class="skills--content">
+		<ul class="skills--items">
+			{% for entr in skillsEntries %}
+				<li class="skills--item">
+					<p class="skills--subtitle">
+						{{ entr.title }}
+					</p>
+					<p>
+						{{ entr.richText }}
+					</p>
+				</li>
+			{% endfor %}
+		</ul>
+	</div>
+
+</section>

@@ -1,0 +1,38 @@
+{% extends "_layouts/_nav-footer.twig" %}
+
+{% block main %}
+
+	{% include "_components/_title.twig" with {
+		title: entry.limitedText4,
+		description: entry.limitedText
+	} %}
+
+	<div class="about--container">
+		<div>
+			{{entry.richText}}
+		</div>
+		<img src="{{ entry.image2.one.url }}" alt="{{ entry.image2.one.title ?? 'Sacha Gazeau' }}">
+
+	</div>
+
+
+	{% include "_components/_skills.twig" with {
+        subtitle: entry.limitedText2
+    } %}
+
+
+	<section id="fun-facts" class="fun-facts">
+		<h3 class="subtitle">
+			<span class="subtitle subtitle__color">#</span>fun-facts</h3>
+
+		{% set funFactEntries = craft.entries.section('myFunFacts').orderBy('structureelements.level') %}
+		<ul class="fun-facts--items">
+			{% for entries in funFactEntries  %}
+				<li class="fun-facts--item">
+					<p>{{ entries.richText }}</p>
+				</li>
+			{% endfor %}
+
+		</ul>
+	</section>
+{% endblock %}

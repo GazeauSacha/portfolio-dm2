@@ -1,0 +1,40 @@
+columnSuffix: null
+handle: contentRepeater
+instructions: null
+name: 'Content Repeater'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 81cc9565-2caf-408a-be31-551c5e3594ae # Apps Block
+    -
+      __assoc__:
+        -
+          - uid
+          - 95db1b42-f629-4197-8147-ee23166c5ae5 # Cards Block
+    -
+      __assoc__:
+        -
+          - uid
+          - 96e9683d-28a2-4248-8624-f0ba97370fcc # Rows Block
+    -
+      __assoc__:
+        -
+          - uid
+          - 838363a3-5dba-407e-aab7-e4918daef5de # Facts Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: 50
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: cards
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

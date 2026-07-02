@@ -1,0 +1,38 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 74196720-145b-4095-a6b3-4484b3eedb39 # Landing Page
+handle: homePage
+maxAuthors: 1
+name: 'Home Page'
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  7a28bd26-7179-4df2-aeee-5de1a2edfe6b: # Portfolio fr
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_landing.twig
+    uriFormat: __home__
+  137189eb-2a1c-408d-b50c-de1e9014893f: # Portfolio en
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_landing.twig
+    uriFormat: __home__
+  c7c94377-c0d0-4616-a042-91fcb8bb348e: # Portfolio
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_landing.twig
+    uriFormat: __home__
+type: single

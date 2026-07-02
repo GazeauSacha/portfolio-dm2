@@ -1,0 +1,41 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: a87e5ab1-6f73-47cd-ad27-d7342e65d010 # Links
+handle: navigations
+maxAuthors: 1
+name: Navigations
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primary entry page'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  7a28bd26-7179-4df2-aeee-5de1a2edfe6b: # Portfolio fr
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_nav-footer.twig
+    uriFormat: '{slug}'
+  137189eb-2a1c-408d-b50c-de1e9014893f: # Portfolio en
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_nav-footer.twig
+    uriFormat: '{slug}'
+  c7c94377-c0d0-4616-a042-91fcb8bb348e: # Portfolio
+    enabledByDefault: true
+    hasUrls: true
+    template: _layouts/_nav-footer.twig
+    uriFormat: '{slug}'
+structure:
+  maxLevels: null
+  uid: 6929a8a8-303f-47cd-8bb9-ac1268e593b2
+type: structure

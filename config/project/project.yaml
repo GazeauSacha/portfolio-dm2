@@ -1,0 +1,83 @@
+dateModified: 1744039554
+email:
+  fromEmail: sachagazeau@gmail.com
+  fromName: portfolio
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  audio:
+    hasUrls: true
+    name: Audio
+    settings:
+      path: '@webroot/assets/audio'
+    type: craft\fs\Local
+    url: '@web/assets/audio'
+  media:
+    hasUrls: true
+    name: Media
+    settings:
+      path: '@webroot/assets/media'
+    type: craft\fs\Local
+    url: '@web/assets/media'
+  pdf:
+    hasUrls: true
+    name: PDF
+    settings:
+      path: '@webroot/assets/pdf'
+    type: craft\fs\Local
+    url: '@web/assets/pdf'
+meta:
+  __names__:
+    1cfbd7c5-1ab1-411c-a4c4-553ceeca8543: 'App Project' # App Project
+    3ecefd35-3ef9-4bfb-ae9c-791de7434850: Media # Media
+    4c136a13-f0f3-49eb-a38f-b56471eed097: 'Project Page' # Project Page
+    5b13697e-44ed-4441-9663-5116ea86741a: 'Contact Page' # Contact Page
+    5e380f58-1516-47c1-950e-3bf20d553b39: Link # Link
+    7a28bd26-7179-4df2-aeee-5de1a2edfe6b: 'Portfolio fr' # Portfolio fr
+    8f51905c-0eff-416a-9d41-7f31f0dd5fe0: 'Simple Text' # Simple Text
+    9df26774-05ff-4dee-b534-d703b20bb18f: Audio # Audio
+    11d9b107-b879-4d2e-a5b1-cc1fe9bc9b89: 'Content Repeater' # Content Repeater
+    81cc9565-2caf-408a-be31-551c5e3594ae: 'Apps Block' # Apps Block
+    95db1b42-f629-4197-8147-ee23166c5ae5: 'Cards Block' # Cards Block
+    96e9683d-28a2-4248-8624-f0ba97370fcc: 'Rows Block' # Rows Block
+    209f9486-9354-4f97-aaae-3db637921991: portfolio # portfolio
+    508a2f0c-0365-483a-9f00-aecd351332b0: 'Public Schema' # Public Schema
+    731f662a-8fa5-462d-85e8-c90d928a0f29: Images # Images
+    1400b704-7832-416d-9ab5-52729dd71aa8: 'Contact Page ' # Contact Page 
+    55288e05-7f9c-479c-91d0-c658795953a8: 'Small Projects ' # Small Projects 
+    137189eb-2a1c-408d-b50c-de1e9014893f: 'Portfolio en' # Portfolio en
+    706636c2-460d-47b3-8759-c24f263a9358: 'About Page ' # About Page 
+    838363a3-5dba-407e-aab7-e4918daef5de: 'Facts Block' # Facts Block
+    28852902-49d7-483f-b51c-fb135ed68234: Image # Image
+    74196720-145b-4095-a6b3-4484b3eedb39: 'Landing Page' # Landing Page
+    a87e5ab1-6f73-47cd-ad27-d7342e65d010: Links # Links
+    ae69a1ce-396f-4e9c-ba9f-70bad27efcd8: 'My fun facts' # My fun facts
+    b63c676a-af5b-4646-b05f-91d77e5eff6d: Skills # Skills
+    b79018b2-0bc2-49ac-9fba-183f82b6a3cc: 'Home Page' # Home Page
+    bb08e443-af33-4a67-b6e7-b125871fed5e: 'Rich Text' # Rich Text
+    bdc7cdfc-8243-409e-a660-e426fb128150: PDF # PDF
+    c03e210f-0dbd-4051-a9bf-62fea3013de0: Simple # Simple
+    c2b90c90-cd7e-48f3-8e8f-a04d1a7cc11a: Thumbnail # Thumbnail
+    c7c94377-c0d0-4616-a042-91fcb8bb348e: Portfolio # Portfolio
+    c54d15cb-4a86-4d59-9189-a79bb025dfa3: 'Limited Text' # Limited Text
+    d849eafe-f392-4fef-a213-1b69df64270e: 'Project Page' # Project Page
+    e1d099a7-87c8-458e-b426-b778adb64f3d: 'Section Selector' # Section Selector
+    e3f55da5-2953-4d81-8bd8-93f1f3eab98b: 'About Page' # About Page
+    f310e02d-b7d8-417d-a566-0e1711226713: Navigations # Navigations
+plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0.0
+system:
+  edition: solo
+  live: true
+  name: portfolio
+  schemaVersion: 5.6.0.2
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true
